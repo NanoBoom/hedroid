@@ -1,0 +1,46 @@
+# Gradle & Android
+.gradle/
+build/
+**/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jks
+*.keystore
+captures/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+
+# Rust & Native / NDK
+target/
+**/target/
+.cxx/
+**/.cxx/
+.externalNativeBuild/
+
+# Secrets & Local Config
+.env
+.env.*
+*.p8
+.local/
+.testloop/
+relay/.dev.vars
+relay/.wrangler/
+.wrangler/
+
+# OS & Misc
+.DS_Store
+__pycache__/
+*.pyc
+
+# Agent local scratch (shared skills/agents in .agents/ & .codex/ stay tracked)
+.claude/*
+!.claude/skills
