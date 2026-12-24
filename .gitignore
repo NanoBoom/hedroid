@@ -35,6 +35,7 @@ target/
 relay/.dev.vars
 relay/.wrangler/
 .wrangler/
+.agents/plugins/stitch/mcp_config.json
 
 # OS & Misc
 .DS_Store
